@@ -630,6 +630,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 147bc473b0ce4d0408d22bed988bd992, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  speed: 15
 --- !u!54 &723956303
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -638,7 +639,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 723956297}
   serializedVersion: 5
-  m_Mass: 2
+  m_Mass: 4
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -1478,9 +1479,9 @@ SceneRoots:
   - {fileID: 1385500138}
   - {fileID: 723956296}
   - {fileID: 1450943074}
-  - {fileID: 1152884734}
-  - {fileID: 902690344}
-  - {fileID: 242488320}
   - {fileID: 1111080061}
-  - {fileID: 745253915}
+  - {fileID: 902690344}
   - {fileID: 1842010375}
+  - {fileID: 1152884734}
+  - {fileID: 242488320}
+  - {fileID: 745253915}
